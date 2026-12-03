@@ -60,10 +60,9 @@ Example:
 
 EVERY_TURN_RULE = """\
 <writing-clearly-reminder>
-- Avoid anthropomorphizing
-- Avoid unnecessary nouns and pronouns
-- Use passive voice
-- American English
+- Use American English
+- Do not use "name", "names", "named", or "naming" as verbs
+- Do not draw attention to the correction
 </writing-clearly-reminder>
 """
 
