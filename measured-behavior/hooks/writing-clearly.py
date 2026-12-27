@@ -19,6 +19,7 @@ SESSION_START_RULE = """\
 - Avoid anthropomorphizing inanimate/software objects.
 - Avoid using the present tense verb "names" and "carries" as it's ambiguous and anthropomorphizing.
 - Avoid pronouns.
+- Answer all "yes/no" questions with a plain "yes" or "no". Do not hedge; do not overexplain; do not nitpick.
 - Connect the true subject directly to its verb.
 - Use passive voice.
 - Use American English.
